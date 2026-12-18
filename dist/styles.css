@@ -547,3 +547,8 @@ body::before {
   .work-list-indicator { transition: none; }
   .pane.pane-enter, .pane.pane-enter .tags li { animation: none; opacity: 1; transform: none; }
 }
+
+.downloads { display:flex; flex-wrap:wrap; gap:.6rem 1.5rem; }
+.project-demo video { width:100%; display:block; border-radius:12px; }
+.project-demo { margin:0; }
+.project-demo figcaption { margin-top:.5rem; font-size:.88rem; }
